@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprofundando Conhecimento em IA</title>
+    <!-- Carregamento do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define a fonte Inter (Mesma da página inicial) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7; /* Cor de fundo da página inicial */
+            scroll-behavior: smooth;
+        }
+
+        /* Estilo para o botão de ação (Mesmo da página inicial) */
+        .action-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .action-button:hover {
+            transform: translateY(-2px);
+            /* Cor de hover mais escura, mantendo a tonalidade principal */
+            background-color: #3c096c; 
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Estilo para o CARD dinâmico */
+        .ia-card {
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: default;
+            border-left: 5px solid #5a189a; /* Destaque lateral roxo */
+        }
+        
+        /* Efeito de transição */
+        .ia-card:hover {
+            transform: translateY(-5px); /* Efeito "flutuante" */
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); /* Sombra mais profunda */
+        }
+
+        /* Ajuste para o conteúdo não ficar escondido pelo cabeçalho fixo */
+        main {
+            padding-top: 5rem; 
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho Fixo (Navbar) - Cor: #3c096c (Mesmo da página inicial) -->
+    <header class="fixed top-0 left-0 w-full bg-[#3c096c] text-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold tracking-tight">Inteligência Artificial</h1>
+        </div>
+    </header>
+    
+    <!-- Conteúdo Principal -->
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+        
+        <!-- Título da Seção -->
+        <div class="mt-8 mb-10 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-[#3c096c] mb-3">
+                Aprofundando Conhecimento em IA
+            </h2>
+            <p class="text-xl text-gray-600">
+                Conceitos essenciais e o impacto da Inteligência Artificial de forma objetiva.
+            </p>
+        </div>
+
+        <!-- Seção de Cards (Grid Responsivo) -->
+        <!-- O grid se ajusta para 1 coluna em mobile e 2 colunas em desktop (lg) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+            
+            <!-- Card 1: Fundamentos da IA -->
+            <div class="ia-card bg-white p-6 md:p-8 rounded-xl shadow-xl">
+                <div class="flex items-center mb-4">
+                    <span class="text-5xl mr-4 text-purple-700">💡</span>
+                    <h3 class="text-2xl font-bold text-[#5a189a]">O que é a IA?</h3>
+                </div>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    A Inteligência Artificial (IA) é um campo da ciência da computação dedicado a criar sistemas que simulam a inteligência humana. Isso inclui tarefas como raciocínio, aprendizado, resolução de problemas e tomada de decisões. É o motor por trás da automatização e da inovação moderna.
+                </p>
+            </div>
+
+            <!-- Card 2: Tipos de IA -->
+            <div class="ia-card bg-white p-6 md:p-8 rounded-xl shadow-xl">
+                <div class="flex items-center mb-4">
+                    <span class="text-5xl mr-4 text-purple-700">🤖</span>
+                    <h3 class="text-2xl font-bold text-[#5a189a]">Tipos: Fraca vs. Forte</h3>
+                </div>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    Existem dois tipos principais. A **IA Fraca** (Narrow AI) é treinada para uma tarefa específica (ex: assistentes virtuais). A **IA Forte** (General AI) é teórica e teria a capacidade cognitiva de um ser humano, podendo resolver qualquer problema.
+                </p>
+            </div>
+
+            <!-- Card 3: Machine Learning (ML) -->
+            <div class="ia-card bg-white p-6 md:p-8 rounded-xl shadow-xl">
+                <div class="flex items-center mb-4">
+                    <span class="text-5xl mr-4 text-purple-700">📈</span>
+                    <h3 class="text-2xl font-bold text-[#5a189a]">Aprendizado de Máquina (ML)</h3>
+                </div>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    O Machine Learning é um subcampo crucial da IA que foca em sistemas que aprendem e melhoram automaticamente através da experiência e do uso de dados, sem serem explicitamente programados. É a base para a maioria das IAs atuais.
+                </p>
+            </div>
+
+            <!-- Card 4: Aplicações e Impacto -->
+            <div class="ia-card bg-white p-6 md:p-8 rounded-xl shadow-xl">
+                <div class="flex items-center mb-4">
+                    <span class="text-5xl mr-4 text-purple-700">🌎</span>
+                    <h3 class="text-2xl font-bold text-[#5a189a]">Aplicações e Impacto Global</h3>
+                </div>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    A IA está presente em nosso dia a dia em recomendações de streaming, carros autônomos, diagnósticos médicos por imagem, otimização de logística e combate a fraudes. Seu impacto está na eficiência, velocidade e capacidade de processamento de informações.
+                </p>
+            </div>
+            
+        </div>
+
+        <!-- Botão Voltar ao Menu -->
+        <!-- O botão usa a tag <a> para navegar para a página inicial (index.inicial.html) -->
+        <div class="text-center py-8">
+             <a href="index.inicial.html" class="inline-block bg-[#5a189a] text-white font-extrabold py-3 px-8 rounded-full action-button hover:bg-[#3c096c] transition duration-300 transform">
+                &larr; Voltar ao Menu
+            </a>
+        </div>
+
+    </main>
+
+</body>
+</html>

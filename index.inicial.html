@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligência Artificial - Tela Inicial</title>
+    <!-- Carregamento do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define a fonte Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            scroll-behavior: smooth; /* Para navegação suave */
+        }
+
+        /* Estilo para o botão de ação */
+        .action-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .action-button:hover {
+            transform: translateY(-2px);
+            /* Cor de hover mais escura, mantendo a tonalidade principal */
+            background-color: #3c096c; 
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Ajuste para o conteúdo não ficar escondido pelo cabeçalho fixo */
+        main {
+            /* Mantendo o padding-top para o cabeçalho. O padding horizontal/vertical para as caixas será adicionado no #home-view. */
+            padding-top: 5rem; 
+        }
+        
+        /* Melhoria na fonte e linha para o conteúdo */
+        .section-text {
+            font-size: 1.125rem; /* text-lg */
+            line-height: 1.75rem; /* leading-relaxed */
+        }
+        
+        /* Garante que as seções tenham pelo menos um tamanho mínimo em colunas */
+        .flex-section {
+            min-height: 20rem; /* Garante altura mínima para um bom visual */
+        }
+
+        /* Removido o estilo customizado que forçava as bordas a serem quadradas (para reintroduzir o arredondamento) */
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho Fixo (Navbar) - Cor: #3c096c (Roxo Escuro Principal) -->
+    <header class="fixed top-0 left-0 w-full bg-[#3c096c] text-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold tracking-tight">Inteligência Artificial</h1>
+        </div>
+    </header>
+    
+    <!-- Conteúdo Principal Dinâmico (SPA) -->
+    <!-- Reintroduzido o padding no container principal e ajustado o espaçamento entre as colunas -->
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+        
+        <!-- Vista Inicial (Home) - Três Colunas Lado a Lado -->
+        <!-- ALTERADO: Aumentado a margem superior (mt-10 para mt-16) para separar mais do header -->
+        <div id="home-view" class="mt-16 flex flex-col md:flex-row space-y-8 md:space-y-0 md:space-x-8">
+            
+            <!-- Seção 1: Sobre IA -->
+            <!-- Restaurado rounded-xl e shadow-xl. Adicionado mb-4 em mobile para manter o espaçamento -->
+            <section id="sobre" class="flex-1 bg-white p-6 md:p-10 rounded-xl shadow-xl transition-all duration-300 transform flex flex-col flex-section">
+                <!-- Título com ÍCONE -->
+                <h2 class="text-3xl font-bold text-[#3c096c] mb-4 border-b-2 pb-2 border-indigo-200 flex items-center">
+                    <span class="mr-3 text-4xl">🧠</span> Sobre Inteligência Artificial
+                </h2>
+                <!-- Texto que cresce para empurrar o botão para baixo -->
+                <p class="text-gray-700 section-text mt-6 mb-6 flex-grow">
+                    A Inteligência Artificial (IA) é um campo da ciência da computação dedicado à criação de sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana, como aprendizado, raciocínio, percepção e tomada de decisão. A IA está transformando indústrias e a vida cotidiana, sendo a base para tecnologias futuras.
+                </p>
+                <!-- Botão -->
+                <button onclick="displayPage('index.sobre.html')" class="bg-[#5a189a] text-white font-semibold py-2 px-6 rounded-full action-button self-start">
+                     Aprofundando Conhecimento
+                </button>
+            </section>
+
+            <!-- Seção 2: Game (Preview) -->
+            <!-- Restaurado rounded-xl e shadow-xl. Adicionado mb-4 em mobile para manter o espaçamento -->
+            <section id="game-preview" class="flex-1 bg-white p-6 md:p-10 rounded-xl shadow-xl transition-all duration-300 transform flex flex-col flex-section">
+                <!-- Título com ÍCONE -->
+                <h2 class="text-3xl font-bold text-[#3c096c] mb-4 border-b-2 pb-2 border-indigo-200 flex items-center">
+                    <span class="mr-3 text-4xl">🎮</span> IA Game - Treinamento de Modelo
+                </h2>
+                <!-- Texto que cresce para empurrar o botão para baixo -->
+                <p class="text-gray-700 section-text mb-6 flex-grow">
+                    Teste suas habilidades de raciocínio lógico em um jogo simples onde você deve "treinar" um modelo de IA a reconhecer padrões em um conjunto limitado de dados. Melhore a performance do seu modelo com base no feedback!
+                </p>
+                <!-- Botão -->
+                <button onclick="displayPage('index.game.html')" class="bg-[#5a189a] text-white font-semibold py-2 px-6 rounded-full action-button self-start">
+                    Vamos Jogar?
+                </button>
+            </section>
+
+            <!-- Seção 3: Quiz (Preview) -->
+            <!-- Restaurado rounded-xl e shadow-xl -->
+            <section id="quiz-preview" class="flex-1 bg-white p-6 md:p-10 rounded-xl shadow-xl transition-all duration-300 transform flex flex-col flex-section">
+                <!-- Título com ÍCONE -->
+                <h2 class="text-3xl font-bold text-[#3c096c] mb-4 border-b-2 pb-2 border-indigo-200 flex items-center">
+                    <span class="mr-3 text-4xl">💡</span> Quiz de Conhecimentos em IA
+                </h2>
+                <!-- Texto que cresce para empurrar o botão para baixo -->
+                <p class="text-gray-700 section-text mb-6 flex-grow">
+                    Quão bem você realmente conhece a área de Inteligência Artificial? Responda a 10 perguntas rápidas sobre história, conceitos e aplicações de IA e descubra seu nível de conhecimento!
+                </p>
+                <!-- Botão -->
+                <button onclick="displayPage('index.quiz.html')" class="bg-[#5a189a] text-white font-semibold py-2 px-6 rounded-full action-button self-start">
+                    Quiz Para Consolidar!
+                </button>
+            </section>
+
+        </div>
+
+        <!-- Vista Game - Inicialmente Oculta -->
+        <!-- ALTERADO: Aumentado a margem superior (mt-10 para mt-16) para separar mais do header -->
+        <div id="game-view" class="hidden p-4 md:p-8 mt-16">
+            <h2 class="text-4xl font-extrabold text-[#3c096c] mb-6">Área do Jogo</h2>
+            <div class="bg-white p-8 rounded-xl shadow-xl h-96 flex items-center justify-center">
+                <p class="text-xl text-gray-500">
+                    [Aqui será a área onde o seu jogo de IA será exibido.]
+                </p>
+            </div>
+            <button onclick="displayPage('home')" class="mt-6 bg-gray-500 text-white font-semibold py-2 px-6 rounded-full action-button hover:bg-gray-600">
+                &larr; Voltar à Página Inicial
+            </button>
+        </div>
+
+        <!-- Vista Quiz - Inicialmente Oculta -->
+        <!-- ALTERADO: Aumentado a margem superior (mt-10 para mt-16) para separar mais do header -->
+        <div id="quiz-view" class="hidden p-4 md:p-8 mt-16">
+            <h2 class="text-4xl font-extrabold text-[#3c096c] mb-6">Área do Quiz</h2>
+            <div class="bg-white p-8 rounded-xl shadow-xl h-96 flex items-center justify-center">
+                <p class="text-xl text-gray-500">
+                    [Aqui será a área onde o seu Quiz será exibido.]
+                </p>
+            </div>
+            <button onclick="displayPage('home')" class="mt-6 bg-gray-500 text-white font-semibold py-2 px-6 rounded-full action-button hover:bg-gray-600">
+                &larr; Voltar à Página Inicial
+            </button>
+        </div>
+
+    </main>
+
+    <script>
+        // Seções principais
+        const homeView = document.getElementById('home-view');
+        const gameView = document.getElementById('game-view');
+        const quizView = document.getElementById('quiz-view');
+        
+        /**
+         * Gerencia a exibição da página (SPA - Single Page Application).
+         * @param {string} pageName - 'home', 'game' ou 'quiz'
+         */
+        function displayPage(pageName) {
+            // Esconde todas as vistas
+            homeView.classList.add('hidden');
+            gameView.classList.add('hidden');
+            quizView.classList.add('hidden');
+            
+            // Exibe a vista solicitada
+            if (pageName === 'home') {
+                homeView.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' }); // Volta ao topo
+            } else if (pageName === 'game') {
+                gameView.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' }); // Volta ao topo
+            } else if (pageName === 'quiz') {
+                quizView.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' }); // Volta ao topo
+            }
+        }
+    </script>
+
+</body>
+</html>
